@@ -25,17 +25,15 @@
 
 <!-- ===================== ABOUT ===================== -->
 
-## <img src="https://api.iconify.design/mdi:account.svg?color=%2338BDF8" width="26" height="26" alt=""/> About Me
+## <img src="https://api.iconify.design/mdi/account.svg?color=%2338BDF8" width="26" height="26" alt=""/> About Me
 
-
-
-- <img src="https://api.iconify.design/mdi:school.svg?color=%2338BDF8" width="18" height="18" alt=""/> &nbsp;CSE Student from **Bangladesh**
-- <img src="https://api.iconify.design/mdi:code-tags.svg?color=%2338BDF8" width="18" height="18" alt=""/> &nbsp;Full Stack Developer focused on **real-world applications**
-- <img src="https://api.iconify.design/mdi:rocket.svg?color=%2338BDF8" width="18" height="18" alt=""/> &nbsp;Building **scalable & production-ready** web systems
-- <img src="https://api.iconify.design/mdi:server.svg?color=%2338BDF8" width="18" height="18" alt=""/> &nbsp;Interested in **Backend Development & System Design**
-- <img src="https://api.iconify.design/mdi:palette.svg?color=%2338BDF8" width="18" height="18" alt=""/> &nbsp;Love clean UI, smooth UX and powerful backend systems
-- <img src="https://api.iconify.design/mdi:sprout.svg?color=%2338BDF8" width="18" height="18" alt=""/> &nbsp;Currently improving my **Full Stack & Software Engineering** skills
-- <img src="https://api.iconify.design/mdi:email.svg?color=%2338BDF8" width="18" height="18" alt=""/> &nbsp;Reach me at **[hnayee005@gmail.com](mailto:hnayee005@gmail.com)**
+- <img src="https://api.iconify.design/mdi/school.svg?color=%2338BDF8" width="18" height="18" alt=""/> &nbsp;CSE Student from **Bangladesh**
+- <img src="https://api.iconify.design/mdi/code-tags.svg?color=%2338BDF8" width="18" height="18" alt=""/> &nbsp;Full Stack Developer focused on **real-world applications**
+- <img src="https://api.iconify.design/mdi/rocket.svg?color=%2338BDF8" width="18" height="18" alt=""/> &nbsp;Building **scalable & production-ready** web systems
+- <img src="https://api.iconify.design/mdi/server.svg?color=%2338BDF8" width="18" height="18" alt=""/> &nbsp;Interested in **Backend Development & System Design**
+- <img src="https://api.iconify.design/mdi/palette.svg?color=%2338BDF8" width="18" height="18" alt=""/> &nbsp;Love clean UI, smooth UX and powerful backend systems
+- <img src="https://api.iconify.design/mdi/sprout.svg?color=%2338BDF8" width="18" height="18" alt=""/> &nbsp;Currently improving my **Full Stack & Software Engineering** skills
+- <img src="https://api.iconify.design/mdi/email.svg?color=%2338BDF8" width="18" height="18" alt=""/> &nbsp;Reach me at **[hnayee005@gmail.com](mailto:hnayee005@gmail.com)**
 
 <br clear="right"/>
 
@@ -43,14 +41,14 @@
 
 <!-- ===================== TECH ARSENAL ===================== -->
 
-## <img src="https://api.iconify.design/mdi:tools.svg?color=%2338BDF8" width="26" height="26" alt=""/> Tech Arsenal
+## <img src="https://api.iconify.design/mdi/tools.svg?color=%2338BDF8" width="26" height="26" alt=""/> Tech Arsenal
 
-### <img src="https://api.iconify.design/mdi:monitor-dashboard.svg?color=%2338BDF8" width="22" height="22" alt=""/> Frontend
+### <img src="https://api.iconify.design/mdi/monitor-dashboard.svg?color=%2338BDF8" width="22" height="22" alt=""/> Frontend
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,flutter,dart&theme=dark&perline=10" alt="Frontend Skills"/>
 </p>
 
-### <img src="https://api.iconify.design/mdi:cog.svg?color=%2338BDF8" width="22" height="22" alt=""/> Backend
+### <img src="https://api.iconify.design/mdi/cog.svg?color=%2338BDF8" width="22" height="22" alt=""/> Backend
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,supabase&theme=dark&perline=10" alt="Backend Skills"/>
   <br/>
@@ -59,14 +57,14 @@
   <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO"/>
 </p>
 
-### <img src="https://api.iconify.design/mdi:database.svg?color=%2338BDF8" width="22" height="22" alt=""/> Database
+### <img src="https://api.iconify.design/mdi/database.svg?color=%2338BDF8" width="22" height="22" alt=""/> Database
 <p align="center">
   <img src="https://skillicons.dev/icons?i=postgres,mysql,prisma&theme=dark&perline=10" alt="Database Skills"/>
   <br/>
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
 </p>
 
-### <img src="https://api.iconify.design/mdi:cloud.svg?color=%2338BDF8" width="22" height="22" alt=""/> Cloud / Services
+### <img src="https://api.iconify.design/mdi/cloud.svg?color=%2338BDF8" width="22" height="22" alt=""/> Cloud / Services
 <p align="center">
   <img src="https://skillicons.dev/icons?i=vercel,firebase,githubactions&theme=dark&perline=10" alt="Cloud Skills"/>
   <br/>
@@ -75,12 +73,12 @@
   <img src="https://img.shields.io/badge/FCM-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase Cloud Messaging"/>
 </p>
 
-### <img src="https://api.iconify.design/mdi:application-cog.svg?color=%2338BDF8" width="22" height="22" alt=""/> Tools & Platforms
+### <img src="https://api.iconify.design/mdi/application-cog.svg?color=%2338BDF8" width="22" height="22" alt=""/> Tools & Platforms
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm,figma,androidstudio&theme=dark&perline=10" alt="Tools & Platforms"/>
 </p>
 
-### <img src="https://api.iconify.design/mdi:language-cpp.svg?color=%2338BDF8" width="22" height="22" alt=""/> Programming Languages
+### <img src="https://api.iconify.design/mdi/language-cpp.svg?color=%2338BDF8" width="22" height="22" alt=""/> Programming Languages
 <p align="center">
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
@@ -91,8 +89,7 @@
 
 <!-- ===================== STATS ===================== -->
 
-## <img src="https://api.iconify.design/mdi:chart-box.svg?color=%2338BDF8" width="26" height="26" alt=""/> GitHub Statistics
-
+## <img src="https://api.iconify.design/mdi/chart-box.svg?color=%2338BDF8" width="26" height="26" alt=""/> GitHub Statistics
 
 <p align="center">
   <img width="70%" src="https://streak-stats.demolab.com?user=Naim-006&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="Streak Stats"/>
@@ -100,13 +97,9 @@
 
 ---
 
-
-
 <!-- ===================== GAMES ===================== -->
 
-## <img src="https://api.iconify.design/mdi:gamepad-variant.svg?color=%2338BDF8" width="26" height="26" alt=""/> Contribution Games
-
-
+## <img src="https://api.iconify.design/mdi/gamepad-variant.svg?color=%2338BDF8" width="26" height="26" alt=""/> Contribution Games
 
 <p align="center">
   <picture>
@@ -114,10 +107,6 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Naim-006/Naim-006/output/github-contribution-grid-snake.svg"/>
     <img width="100%" alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Naim-006/Naim-006/output/github-contribution-grid-snake.svg"/>
   </picture>
-</p>
-
-<p align="center">
- 
 </p>
 
 <p align="center">
@@ -132,23 +121,23 @@
 
 <!-- ===================== PROJECTS ===================== -->
 
-## <img src="https://api.iconify.design/mdi:rocket-launch.svg?color=%2338BDF8" width="26" height="26" alt=""/> Featured Projects
+## <img src="https://api.iconify.design/mdi/rocket-launch.svg?color=%2338BDF8" width="26" height="26" alt=""/> Featured Projects
 
 | Project | Description |
 | :--- | :--- |
-| <img src="https://api.iconify.design/mdi:cellphone-link.svg?color=%2338BDF8" width="18" height="18" alt=""/> **DIU Tracker** | University-focused student management and tracking platform. |
-| <img src="https://api.iconify.design/mdi:car.svg?color=%2338BDF8" width="18" height="18" alt=""/> **Lesson Tracker Pro** | Complete management platform for UK driving instructors, pupils and companies. |
-| <img src="https://api.iconify.design/mdi:shopping.svg?color=%2338BDF8" width="18" height="18" alt=""/> **TechBaksho** | Modern Bangladeshi online gadget and accessories marketplace. |
-| <img src="https://api.iconify.design/mdi:silverware-fork-knife.svg?color=%2338BDF8" width="18" height="18" alt=""/> **Meal Management System** | Full-stack meal and management platform. |
-| <img src="https://api.iconify.design/mdi:book-open-page-variant.svg?color=%2338BDF8" width="18" height="18" alt=""/> **University Archive Platform** | Digital platform for organizing and accessing university resources. |
-| <img src="https://api.iconify.design/mdi:point-of-sale.svg?color=%2338BDF8" width="18" height="18" alt=""/> **Optical POS System** | Point-of-sale and inventory management system. |
-| <img src="https://api.iconify.design/mdi:movie-open.svg?color=%2338BDF8" width="18" height="18" alt=""/> **Real-time Movie Sync Platform** | Real-time synchronized movie watching experience. |
+| <img src="https://api.iconify.design/mdi/cellphone-link.svg?color=%2338BDF8" width="18" height="18" alt=""/> **DIU Tracker** | University-focused student management and tracking platform. |
+| <img src="https://api.iconify.design/mdi/car.svg?color=%2338BDF8" width="18" height="18" alt=""/> **Lesson Tracker Pro** | Complete management platform for UK driving instructors, pupils and companies. |
+| <img src="https://api.iconify.design/mdi/shopping.svg?color=%2338BDF8" width="18" height="18" alt=""/> **TechBaksho** | Modern Bangladeshi online gadget and accessories marketplace. |
+| <img src="https://api.iconify.design/mdi/silverware-fork-knife.svg?color=%2338BDF8" width="18" height="18" alt=""/> **Meal Management System** | Full-stack meal and management platform. |
+| <img src="https://api.iconify.design/mdi/book-open-page-variant.svg?color=%2338BDF8" width="18" height="18" alt=""/> **University Archive Platform** | Digital platform for organizing and accessing university resources. |
+| <img src="https://api.iconify.design/mdi/point-of-sale.svg?color=%2338BDF8" width="18" height="18" alt=""/> **Optical POS System** | Point-of-sale and inventory management system. |
+| <img src="https://api.iconify.design/mdi/movie-open.svg?color=%2338BDF8" width="18" height="18" alt=""/> **Real-time Movie Sync Platform** | Real-time synchronized movie watching experience. |
 
 ---
 
 <!-- ===================== QUOTE ===================== -->
 
-## <img src="https://api.iconify.design/mdi:format-quote-open.svg?color=%2338BDF8" width="26" height="26" alt=""/> Dev Quote
+## <img src="https://api.iconify.design/mdi/format-quote-open.svg?color=%2338BDF8" width="26" height="26" alt=""/> Dev Quote
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote"/>
@@ -158,7 +147,7 @@
 
 <!-- ===================== CONNECT ===================== -->
 
-## <img src="https://api.iconify.design/mdi:link-variant.svg?color=%2338BDF8" width="26" height="26" alt=""/> Connect With Me
+## <img src="https://api.iconify.design/mdi/link-variant.svg?color=%2338BDF8" width="26" height="26" alt=""/> Connect With Me
 
 <p align="center">
   <a href="https://github.com/Naim-006" target="_blank">
@@ -179,7 +168,7 @@
 
 <!-- ===================== VISITORS ===================== -->
 
-## <img src="https://api.iconify.design/mdi:eye.svg?color=%2338BDF8" width="26" height="26" alt=""/> Profile Visitors
+## <img src="https://api.iconify.design/mdi/eye.svg?color=%2338BDF8" width="26" height="26" alt=""/> Profile Visitors
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=naim-006&label=Profile%20Visitors&color=0e75b6&style=for-the-badge" alt="Profile Visitors"/>
